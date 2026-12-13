@@ -1,0 +1,27 @@
+[
+  {
+    "manifestVersion": 2,
+    "deprecated": false,
+    "name": "SubDL",
+    "description": "Arabic subtitles from subdl.com (needs a free API key)",
+    "id": "subdl-unofficial",
+    "version": "1.0.3",
+    "type": "subtitle",
+    "accuracy": "low",
+    "ratio": 0,
+    "icon": "https://subdl.com/favicon.ico",
+    "media": "both",
+    "url": "aHR0cHM6Ly9hcGkuc3ViZGwuY29t",
+    "languages": ["US"],
+    "update": "https://raw.githubusercontent.com/lnrdd/hayase-subdl/main/test-b.json",
+    "code": "https://raw.githubusercontent.com/lnrdd/hayase-subdl/main/subdl.js",
+    "rateLimit": 2,
+    "options": {
+      "apiKey": {
+        "type": "string",
+        "description": "Your SubDL API key",
+        "default": ""
+      }
+    }
+  }
+]
