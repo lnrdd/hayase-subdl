@@ -1,0 +1,36 @@
+[
+  {
+    "manifestVersion": 2,
+    "name": "SubDL",
+    "description": "Subtitles from subdl.com (Arabic by default). Requires a free SubDL API key.",
+    "id": "subdl-unofficial",
+    "version": "1.0.0",
+    "type": "subtitle",
+    "accuracy": "low",
+    "icon": "https://subdl.com/favicon.ico",
+    "media": "both",
+    "url": "aHR0cHM6Ly9hcGkuc3ViZGwuY29t",
+    "languages": ["SA", "US"],
+    "update": "https://raw.githubusercontent.com/lnrdd/hayase-subdl/main/index.json",
+    "code": "https://raw.githubusercontent.com/lnrdd/hayase-subdl/main/subdl.js",
+    "rateLimit": 2,
+    "options": {
+      "apiKey": {
+        "type": "string",
+        "description": "Your SubDL API key (subdl.com > Account settings)",
+        "default": ""
+      },
+      "language": {
+        "type": "select",
+        "description": "Subtitle language",
+        "values": ["AR", "EN", "FR", "ES", "TR", "ID", "RU", "FA"],
+        "default": "AR"
+      },
+      "maxResults": {
+        "type": "number",
+        "description": "How many subtitle files to fetch per episode (1-6)",
+        "default": 3
+      }
+    }
+  }
+]
