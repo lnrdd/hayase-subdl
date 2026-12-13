@@ -1,0 +1,16 @@
+[
+  {
+    "id": "subdl-unofficial",
+    "name": "SubDL",
+    "version": "1.0.2",
+    "type": "subtitle",
+    "accuracy": "low",
+    "ratio": 0,
+    "media": "both",
+    "languages": ["all"],
+    "nsfw": false,
+    "icon": "https://subdl.com/favicon.ico",
+    "update": "https://raw.githubusercontent.com/lnrdd/hayase-subdl/main/test-a.json",
+    "code": "https://raw.githubusercontent.com/lnrdd/hayase-subdl/main/subdl.js"
+  }
+]
